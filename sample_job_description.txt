@@ -1,0 +1,52 @@
+Senior Full Stack Engineer
+
+Company: TechCorp Solutions
+Location: Remote / San Francisco, CA
+
+About the Role:
+
+We are seeking a talented Senior Full Stack Engineer to join our growing engineering team. You will be responsible for designing, developing, and maintaining scalable web applications that serve millions of users worldwide. This role requires a strong foundation in both frontend and backend technologies, with a focus on delivering high-quality, performant solutions.
+
+Key Responsibilities:
+
+- Design and develop robust, scalable web applications using modern frameworks
+- Build and maintain RESTful APIs and microservices architecture
+- Collaborate with product managers, designers, and other engineers to deliver features
+- Write clean, maintainable, and well-tested code
+- Participate in code reviews and mentor junior developers
+- Optimize application performance and ensure scalability
+- Contribute to architectural decisions and technical planning
+
+Required Qualifications:
+
+- 5+ years of professional software engineering experience
+- Strong proficiency in JavaScript/TypeScript and Python
+- Experience with modern frontend frameworks (React, Vue.js, or Angular)
+- Solid understanding of backend development (Node.js, Django, or similar)
+- Experience with relational and NoSQL databases (PostgreSQL, MongoDB)
+- Proficiency with Git and version control best practices
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Strong understanding of RESTful API design and microservices
+- Experience with CI/CD pipelines and DevOps practices
+- Excellent problem-solving and communication skills
+
+Preferred Qualifications:
+
+- Experience with containerization (Docker, Kubernetes)
+- Knowledge of GraphQL
+- Experience with real-time technologies (WebSockets, Socket.io)
+- Familiarity with Agile/Scrum methodologies
+- Open source contributions
+- Experience with testing frameworks (Jest, Pytest, Cypress)
+- Bachelor's degree in Computer Science or related field
+
+What We Offer:
+
+- Competitive salary and equity package
+- Comprehensive health benefits
+- Flexible work arrangements
+- Professional development opportunities
+- Collaborative and innovative team environment
+- Cutting-edge technology stack
+
+If you're passionate about building exceptional software and want to make an impact at a fast-growing company, we'd love to hear from you!

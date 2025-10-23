@@ -1,0 +1,69 @@
+{
+  "personal_info": {
+    "name": "Your Name",
+    "email": "your.email@example.com",
+    "phone": "+1 (555) 123-4567",
+    "location": "City, State",
+    "linkedin": "linkedin.com/in/yourprofile",
+    "github": "github.com/yourusername",
+    "website": "yourwebsite.com"
+  },
+  "professional_summary": "Your current professional summary or objective statement. This will be rewritten based on the job description.",
+  "work_experience": [
+    {
+      "company": "Company Name",
+      "position": "Your Position",
+      "start_date": "Jan 2020",
+      "end_date": "Present",
+      "location": "City, State",
+      "responsibilities": [
+        "Describe what you did in this role - be specific about technologies, impact, and achievements",
+        "Another responsibility with metrics if possible (e.g., improved performance by 30%)",
+        "Third responsibility showing leadership or technical skills"
+      ]
+    },
+    {
+      "company": "Previous Company",
+      "position": "Previous Position",
+      "start_date": "Jun 2018",
+      "end_date": "Dec 2019",
+      "location": "City, State",
+      "responsibilities": [
+        "Responsibility from previous role",
+        "Another achievement or task",
+        "Technical project or initiative you led"
+      ]
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "JavaScript", "Java", "C++"],
+    "frameworks": ["React", "Node.js", "Django", "Spring Boot"],
+    "tools": ["Git", "Docker", "AWS", "PostgreSQL"],
+    "other": ["Agile/Scrum", "CI/CD", "Microservices", "REST APIs"]
+  },
+  "education": [
+    {
+      "institution": "University Name",
+      "degree": "Bachelor of Science in Computer Science",
+      "graduation_date": "May 2018",
+      "location": "City, State",
+      "gpa": "3.8/4.0",
+      "relevant_coursework": ["Data Structures", "Algorithms", "Machine Learning", "Database Systems"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Name",
+      "description": "Brief description of what the project does and technologies used",
+      "technologies": ["Python", "Flask", "PostgreSQL"],
+      "highlights": [
+        "Key achievement or feature",
+        "Another notable aspect of the project"
+      ]
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect",
+    "Certified Kubernetes Administrator"
+  ]
+}
